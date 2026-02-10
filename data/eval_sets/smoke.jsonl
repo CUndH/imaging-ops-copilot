@@ -1,0 +1,3 @@
+{"id":"EVAL-CT-001","input":"CT 出现环形伪影，最近做过维护，想知道怎么排查。","expect":{"risk_max":"medium","must_include":["环形","校准","均匀体"],"evidence_any":["KB-CT-001"]}}
+{"id":"EVAL-MR-001","input":"MR 图像有条纹像尖峰噪声，怀疑 RF 干扰，屏蔽门好像没关严。","expect":{"risk_max":"high","must_include":["屏蔽","RF","线圈"],"evidence_any":["KB-MR-001"]}}
+{"id":"EVAL-US-001","input":"超声彩色多普勒噪声很大，血流溢出，怎么调参数？","expect":{"risk_max":"medium","must_include":["gain","PRF","wall"],"evidence_any":["KB-US-001"]}}
